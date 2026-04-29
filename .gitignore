@@ -1,0 +1,8 @@
+extra
+node_modules
+.dockerignore
+Dockerfile
+.env
+public/img/extra
+heroku.txt
+
